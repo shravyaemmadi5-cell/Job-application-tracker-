@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>JobTrack</h1>
+    <p>Track your career journey</p>
+</header>
+
+<main>
+    <section class="stats">
+        <div class="card">
+            <h3>Total Jobs</h3>
+            <h2 id="total">0</h2>
+        </div>
+        <div class="card">
+            <h3>Applied</h3>
+            <h2 id="applied">0</h2>
+        </div>
+        <div class="card">
+            <h3>Interviews</h3>
+            <h2 id="interviews">0</h2>
+        </div>
+        <div class="card">
+            <h3>Selected</h3>
+            <h2 id="selected">0</h2>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <h2>Add Job Application</h2>
+
+        <form id="jobForm">
+            <input id="company" placeholder="Company Name" required>
+            <input id="role" placeholder="Job Role" required>
+            <input id="date" type="date" required>
+
+            <select id="status">
+                <option>Applied</option>
+                <option>Interview</option>
+                <option>Selected</option>
+                <option>Rejected</option>
+            </select>
+
+            <button type="submit" id="submitBtn">
+                Add Application
+            </button>
+        </form>
+    </section>
+
+    <section class="applications">
+        <h2>My Applications</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search company or role..."
+        >
+
+        <div id="jobList"></div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 JobTrack | Built by Shravya</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
