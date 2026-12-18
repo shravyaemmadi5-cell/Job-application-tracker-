@@ -1,0 +1,126 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5fa;
+    color: #222;
+}
+
+header {
+    background: #243b64;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+main {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.card, .form-section, .applications {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.card h3 {
+    color: #777;
+    font-size: 14px;
+}
+
+.card h2 {
+    color: #243b64;
+    margin-top: 10px;
+    font-size: 28px;
+}
+
+.form-section, .applications {
+    margin-bottom: 25px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    margin-top: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 7px;
+    background: #243b64;
+    color: white;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.job-card {
+    background: #f8f9fc;
+    padding: 18px;
+    border-radius: 9px;
+    margin-top: 15px;
+    border-left: 4px solid #243b64;
+}
+
+.job-card p {
+    margin-top: 8px;
+    color: #555;
+}
+
+.job-card button {
+    margin-right: 8px;
+}
+
+.delete {
+    background: #d94343;
+}
+
+.status {
+    font-weight: bold;
+    color: #243b64;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+@media (min-width: 650px) {
+    .stats {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    #jobForm {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+}
